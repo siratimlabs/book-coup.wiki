@@ -71,21 +71,21 @@ your-username/label/short-description
 ### 🎨 Examples:
 
 ```bash
-nikolai/feat/animated-hero-section
-nikolai/fix/navbar-not-collapsing
-nikolai/docs/update-readme-guide
+nekolaiv/feat/animated-hero-section
+nekolaiv/fix/navbar-not-collapsing
+nekolaiv/docs/update-readme-guide
 ```
 
 | Part           | Meaning                           |
 | -------------- | --------------------------------- |
-| `nikolai`      | Your GitHub username              |
+| `nekolaiv`      | Your GitHub username              |
 | `feat` / `fix` | The type of change you're making  |
 | `description`  | A quick note of what you're doing |
 
 Create a branch like this:
 
 ```bash
-git checkout -b nikolai/feat/animated-hero-section
+git checkout -b nekolaiv/feat/animated-hero-section
 ```
 
 ---
@@ -108,7 +108,7 @@ Now, it’s time to write a **commit message**.
 
 ### Option A: 💡 Let GitHub Copilot Do It
 
-If you're using [[GitHub Copilot in VSCode](https://github.com/features/copilot)](https://github.com/features/copilot), it may suggest a commit message for you automatically. Accept it if it makes sense!
+If you're using [GitHub Copilot in VSCode](https://github.com/features/copilot), it may suggest a commit message for you automatically. Accept it if it makes sense!
 
 ### Option B: ✍️ Use a Semantic Commit Message
 
@@ -184,7 +184,7 @@ We use labels in branch names and commits like:
 * `refactor`: for internal code restructuring
 
 👉 Check out our full guide:
-📘 [[Labeling Branches & Commits →](https://chatgpt.com/labels)](../labels)
+📘 [Labeling Branches & Commits →](../labels)
 
 ---
 
