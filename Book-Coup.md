@@ -79,7 +79,7 @@ The User View is designed for students to easily navigate the library:
 
 Book Coup leverages modern and robust technologies for a scalable and efficient system:
 
-  * **Framework**: [[Next.js](https://nextjs.org/)](https://nextjs.org/) - Chosen for its server-side rendering capabilities, performance, and developer experience.
+  * **Framework**: [Next.js](https://nextjs.org/) - Chosen for its server-side rendering capabilities, performance, and developer experience.
   * **Languages**: HTML, CSS, JavaScript - The foundational web technologies.
   * **Styling**: Tailwind CSS (optional future enhancement) - Planned for utility-first CSS for rapid UI development.
   * **Version Control**: Git & GitHub - Essential for collaborative development and maintaining a clear history of changes.
@@ -106,7 +106,7 @@ For developers or those who want to explore Book Coup firsthand, here's how to g
     ```bash
     npm run dev
     ```
-5.  Open your web browser and go to [[http://localhost:3000](https://www.google.com/search?q=http://localhost:3000)](https://www.google.com/search?q=http://localhost:3000) to view the application in action.
+5.  Open your web browser and go to [http://localhost:3000](https://www.google.com/search?q=http://localhost:3000) to view the application in action.
 
 -----
 
@@ -135,7 +135,7 @@ Please align your contributions with our code style and the overall goals of the
 
 ## 📄 License
 
-This project is open-source and released under the **MIT License**. For full details, see the [[LICENSE](https://www.google.com/search?q=LICENSE)](https://www.google.com/search?q=LICENSE) file in the repository.
+This project is open-source and released under the **MIT License**. For full details, see the [LICENSE](https://www.google.com/search?q=LICENSE) file in the repository.
 
 -----
 
