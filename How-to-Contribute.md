@@ -184,7 +184,7 @@ We use labels in branch names and commits like:
 * `refactor`: for internal code restructuring
 
 👉 Check out our full guide:
-📘 [Labeling Branches & Commits →](./Git Branch and Commit Labels Guide)
+📘 [Labeling Branches & Commits →](https://github.com/nekolaiv/book-coup/wiki/Git-Branch-and-Commit-Labels-Guide)
 
 ---
 
